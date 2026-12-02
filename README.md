@@ -17,6 +17,27 @@ The lab runs on a private VirtualBox NAT Network so that Kali (the attacker/test
 
 ---
 
+## 🗂️ Repository contents
+
+The repository contains this README and the following 12 evidence screenshots. They are embedded in the relevant setup and verification steps below.
+
+| Evidence file | What it documents |
+|---|---|
+| [1-screenshot-nat-network-setup.png](./1-screenshot-nat-network-setup.png) | VirtualBox NAT Network configuration |
+| [2-screenshot-kali-vm-snapshot.png](./2-screenshot-kali-vm-snapshot.png) | Kali VM imported into VirtualBox |
+| [3-screenshot-kali-desktop-running.png](./3-screenshot-kali-desktop-running.png) | Kali desktop booted successfully |
+| [4-screenshot-android-image-download.png](./4-screenshot-android-image-download.png) | Android-x86 image download |
+| [5-screenshot-android-archive-properties.png](./5-screenshot-android-archive-properties.png) | Downloaded Android archive properties |
+| [6-screenshot-android-vdi-extracted.png](./6-screenshot-android-vdi-extracted.png) | Extracted Android VDI image |
+| [7-screenshot-android-network-config-running.png](./7-screenshot-android-network-config-running.png) | Android network configuration and both VMs running |
+| [8-screenshot-virtualbox-manager.png](./8-screenshot-virtualbox-manager.png) | VirtualBox Manager installation |
+| [9-screenshot-android-home-screen.png](./9-screenshot-android-home-screen.png) | Android-x86 home screen after boot |
+| [11-screenshot-both-snapshots-taken.png](./11-screenshot-both-snapshots-taken.png) | Final snapshots of both VMs |
+| [12-screenshot-full-verification-nmap.png](./12-screenshot-full-verification-nmap.png) | Connectivity checks and Nmap verification |
+| [13-screenshot-kali-manual-ip-config.png](./13-screenshot-kali-manual-ip-config.png) | Kali static IPv4 configuration |
+
+---
+
 ## 🎯 Objectives
 
 - Install VirtualBox and 7-Zip on the host machine.
