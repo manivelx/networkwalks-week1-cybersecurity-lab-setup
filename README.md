@@ -1,14 +1,14 @@
 <h1 align="center">Networkwalks · Week 01</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E53935&center=true&vCenter=true&width=900&lines=KALI-LINUX%20%20%C2%B7%20%20VIRTUALBOX%20%20%C2%B7%20%20NMAP%20%20%C2%B7%20%20NETWORKING" alt="kali-linux, virtualbox, nmap, networking" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=0D9488&center=true&vCenter=true&width=900&lines=KALI-LINUX%20%20%C2%B7%20%20VIRTUALBOX%20%20%C2%B7%20%20ANDROID-X86%20%20%C2%B7%20%20NMAP" alt="KALI-LINUX, VIRTUALBOX, ANDROID-X86, NMAP" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/KALI-LINUX-171717?style=for-the-badge&labelColor=E53935" alt="kali-linux" />
-  <img src="https://img.shields.io/badge/VIRTUALBOX-171717?style=for-the-badge&labelColor=E53935" alt="virtualbox" />
-  <img src="https://img.shields.io/badge/NMAP-171717?style=for-the-badge&labelColor=E53935" alt="nmap" />
-  <img src="https://img.shields.io/badge/NETWORKING-171717?style=for-the-badge&labelColor=E53935" alt="networking" />
+  <img src="https://img.shields.io/badge/KALI-LINUX-171717?style=for-the-badge&labelColor=0D9488" alt="KALI LINUX" />
+  <img src="https://img.shields.io/badge/VIRTUALBOX-171717?style=for-the-badge&labelColor=0D9488" alt="VIRTUALBOX" />
+  <img src="https://img.shields.io/badge/ANDROID-X86-171717?style=for-the-badge&labelColor=0D9488" alt="ANDROID X86" />
+  <img src="https://img.shields.io/badge/NMAP-171717?style=for-the-badge&labelColor=0D9488" alt="NMAP" />
 </p>
 
 <p align="center">
