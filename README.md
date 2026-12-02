@@ -1,16 +1,23 @@
+<h1 align="center">Networkwalks · Week 01</h1>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:101010,100:351010&height=170&section=header&text=Networkwalks%20%C2%B7%20Week%2001&fontSize=40&fontColor=ffffff&fontAlignY=42&desc=CYBERSECURITY%20LAB%20%C2%B7%20VIRTUALIZATION%20%C2%B7%20NETWORKING&descAlignY=70&descSize=14" alt="Networkwalks · Week 01 — CYBERSECURITY LAB · VIRTUALIZATION · NETWORKING" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E53935&center=true&vCenter=true&width=900&lines=KALI-LINUX%20%20%C2%B7%20%20VIRTUALBOX%20%20%C2%B7%20%20NMAP%20%20%C2%B7%20%20NETWORKING" alt="kali-linux, virtualbox, nmap, networking" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/BUILT%20BY-MANIVELX-E53935?style=for-the-badge&labelColor=171717" alt="Built by manivelx" />
-  <a href="https://github.com/manivelx"><img src="https://img.shields.io/badge/GITHUB-%40manivelx-ffffff?style=for-the-badge&logo=github&logoColor=white&labelColor=171717" alt="GitHub profile" /></a>
-  <a href="https://manivelx.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-E53935?style=for-the-badge&labelColor=171717" alt="Portfolio" /></a>
+  <img src="https://img.shields.io/badge/KALI-LINUX-171717?style=for-the-badge&labelColor=E53935" alt="kali-linux" />
+  <img src="https://img.shields.io/badge/VIRTUALBOX-171717?style=for-the-badge&labelColor=E53935" alt="virtualbox" />
+  <img src="https://img.shields.io/badge/NMAP-171717?style=for-the-badge&labelColor=E53935" alt="nmap" />
+  <img src="https://img.shields.io/badge/NETWORKING-171717?style=for-the-badge&labelColor=E53935" alt="networking" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/manivelx">GITHUB</a> · <a href="https://manivelx.github.io">PORTFOLIO</a>
 </p>
 
 ---
 
-**Networkwalks | Week 1 | Tools: VirtualBox + Kali Linux + Android-x86**
+*Networkwalks | Week 1 | Tools: VirtualBox + Kali Linux + Android-x86**
 
 ![Task](https://img.shields.io/badge/Task-1%20of%205-blue?style=flat-square)
 ![Timeline](https://img.shields.io/badge/Timeline-Week%201-808080?style=flat-square)
