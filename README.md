@@ -1,21 +1,6 @@
-<p align="center">
-  <img src="./readme-banner.svg" alt="Networkwalks · Week 01 — ISOLATED VIRTUAL LAB · KALI LINUX ↔ ANDROID-X86" width="100%" />
-</p>
+# 🖥️ Cybersecurity & Pentesting Lab Setup
 
-<p align="center">
-  <img src="https://img.shields.io/badge/VirtualBox-171717?style=for-the-badge&labelColor=0D9488" alt="VirtualBox" />
-  <img src="https://img.shields.io/badge/Kali_Linux-171717?style=for-the-badge&labelColor=0D9488" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Android-x86-171717?style=for-the-badge&labelColor=0D9488" alt="Android-x86" />
-  <img src="https://img.shields.io/badge/Nmap-171717?style=for-the-badge&labelColor=0D9488" alt="Nmap" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/manivelx">GITHUB</a> · <a href="https://manivelx.github.io">PORTFOLIO</a>
-</p>
-
----
-
-*Networkwalks | Week 1 | Tools: VirtualBox + Kali Linux + Android-x86*
+**Networkwalks | Week 1 | Tools: VirtualBox + Kali Linux + Android-x86**
 
 ![Task](https://img.shields.io/badge/Task-1%20of%205-blue?style=flat-square)
 ![Timeline](https://img.shields.io/badge/Timeline-Week%201-808080?style=flat-square)
