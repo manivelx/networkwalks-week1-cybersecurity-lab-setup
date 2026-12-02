@@ -1,4 +1,14 @@
-# 🖥️ Cybersecurity & Pentesting Lab Setup
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:101010,100:351010&height=170&section=header&text=Networkwalks%20%C2%B7%20Week%2001&fontSize=40&fontColor=ffffff&fontAlignY=42&desc=CYBERSECURITY%20LAB%20%C2%B7%20VIRTUALIZATION%20%C2%B7%20NETWORKING&descAlignY=70&descSize=14" alt="Networkwalks · Week 01 — CYBERSECURITY LAB · VIRTUALIZATION · NETWORKING" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/BUILT%20BY-MANIVELX-E53935?style=for-the-badge&labelColor=171717" alt="Built by manivelx" />
+  <a href="https://github.com/manivelx"><img src="https://img.shields.io/badge/GITHUB-%40manivelx-ffffff?style=for-the-badge&logo=github&logoColor=white&labelColor=171717" alt="GitHub profile" /></a>
+  <a href="https://manivelx.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-E53935?style=for-the-badge&labelColor=171717" alt="Portfolio" /></a>
+</p>
+
+---
 
 **Networkwalks | Week 1 | Tools: VirtualBox + Kali Linux + Android-x86**
 
